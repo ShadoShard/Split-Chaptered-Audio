@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=77.0.3"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "split-chaptered-audio"
+version = "0.1.0"
+description = "Split a chaptered audiobook/audio file into per-chapter files."
+readme = "README.md"
+requires-python = ">=3.9"
+license = "Apache-2.0"
+license-files = ["LICENSE"]
+
+[project.scripts]
+split-chaptered-audio = "split_chaptered_audio:main"
+
+[tool.setuptools]
+py-modules = ["split_chaptered_audio"]
